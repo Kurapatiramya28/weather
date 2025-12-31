@@ -1,0 +1,100 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "SF Pro Display", "Segoe UI", sans-serif;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  background:
+    radial-gradient(at top left, #7dd3fc, transparent 60%),
+    radial-gradient(at bottom right, #38bdf8, transparent 60%),
+    linear-gradient(135deg, #e0f2fe, #bae6fd);
+
+  color: #0f172a;
+}
+#city {
+  width: 280px;
+  padding: 0.8rem 1rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(10px);
+  color: #0f172a;
+  outline: none;
+  font-size: 1rem;
+}
+
+#city::placeholder {
+  color: #475569;
+}
+button {
+  padding: 0.75rem 1.6rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+
+  color: #0f172a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.6);
+  transform: translateY(-2px);
+}
+#main {
+  margin-top: 1.5rem;
+}
+.weather-card {
+  width: 300px;
+  padding: 2rem;
+  border-radius: 26px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.6s ease;
+}
+.weather-card h3 {
+  font-size: clamp(3rem, 8vw, 5rem);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #0f172a;
+}
+.weather-card p {
+  font-size: 1rem;
+  color: #334155;
+  letter-spacing: 0.4px;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (min-width: 768px) {
+  .weather-card {
+    width: 380px;
+  }
+
+  #city {
+    width: 320px;
+  }
+}
